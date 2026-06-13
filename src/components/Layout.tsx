@@ -23,7 +23,7 @@ export function Layout({ page, onNavigate, children }: LayoutProps) {
           <span>
             <strong>สวนคำศัพท์</strong>
             <small>Spelling Garden</small>
-            <span class="creator-credit">♡ สร้างแอพโดย พ่อน้องเปรม</span>
+            <span class="creator-credit">♡ สร้างแอพโดย พ่อน๊อต</span>
           </span>
         </button>
         <div class="top-reward" aria-label="เป้าหมายการเรียน">
