@@ -69,6 +69,20 @@ button:disabled { cursor: not-allowed; opacity: 0.48; transform: none !important
 }
 .brand strong { display: block; font-size: 17px; color: var(--green-900); }
 .brand small { display: block; color: #66806f; font-weight: 600; }
+.creator-credit {
+  width: fit-content;
+  margin-top: 2px;
+  padding: 1px 7px;
+  border: 1px solid #d8b93f;
+  border-radius: 999px;
+  display: block;
+  color: #765c18;
+  background: #fff3a9;
+  font-size: 9px;
+  font-weight: 800;
+  line-height: 1.45;
+  box-shadow: 0 2px 0 rgba(130, 96, 20, .12);
+}
 .top-reward {
   display: flex;
   align-items: center;
@@ -514,10 +528,11 @@ h1, h2, strong { letter-spacing: -.015em; }
 
 @media (max-width: 600px) {
   .app-shell { padding-bottom: 88px; }
-  .topbar { height: 66px; padding: 0 14px; }
+  .topbar { height: 72px; padding: 0 14px; }
   .brand-mark { width: 42px; height: 42px; font-size: 23px; }
   .brand strong { font-size: 15px; }
   .brand small { font-size: 10px; }
+  .creator-credit { font-size: 8px; padding-inline: 6px; }
   .top-reward span:last-child { display: none; }
   .top-reward { padding: 7px 10px; }
   .main-content { width: min(100% - 22px, 1180px); }
